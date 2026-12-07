@@ -1,5 +1,5 @@
 ---
-title: "Evaluating the Impact of New Jersey’s Extreme Risk Protection Order Law on Firearm Violence"
+title: "Association of Extreme Risk Protection Orders with Firearm Homicide Rates among Men and Women"
 author: "Aayush Chitransh"
 date: "2026-09-02"
 output:
